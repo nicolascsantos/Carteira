@@ -1,4 +1,6 @@
 <Solution>
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="src/Carteira.Domain/Carteira.Domain.csproj" Id="5a6684fa-58cc-4394-a8da-85ec802024ec" />
+  </Folder>
   <Folder Name="/tests/" />
 </Solution>
